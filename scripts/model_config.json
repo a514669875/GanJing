@@ -1,0 +1,24 @@
+{
+  "models": {
+    "杠精 1 号": {
+      "api_key": "your_deepseek_api_key_1",
+      "base_url": "https://api.deepseek.com",
+      "model_name": "deepseek-chat"
+    },
+    "杠精 2 号": {
+      "api_key": "your_deepseek_api_key_2",
+      "base_url": "https://api.deepseek.com",
+      "model_name": "deepseek-chat"
+    },
+    "杠精 3 号": {
+      "api_key": "your_deepseek_api_key_3",
+      "base_url": "https://api.deepseek.com",
+      "model_name": "deepseek-chat"
+    },
+    "友好杠精": {
+      "api_key": "your_deepseek_api_key_4",
+      "base_url": "https://api.deepseek.com",
+      "model_name": "deepseek-chat"
+    }
+  }
+}
